@@ -1,0 +1,36 @@
+#phases-root{--phase-ink:#253d34;--phase-muted:#63796a;--phase-accent:#c77c48;color:var(--phase-ink);background:#f5f4ed;padding:clamp(70px,8vw,130px) 5%;font-family:'DM Sans',sans-serif}
+#phases-root *,#phases-root *::before,#phases-root *::after{box-sizing:border-box}
+#phases-root .phases-shell{max-width:1440px;margin:auto}
+#phases-root .phases-heading{display:flex;justify-content:space-between;align-items:end;gap:40px;margin-bottom:46px}
+#phases-root .phases-eyebrow,#phases-root .phases-visual-top,#phases-root .phases-caption,#phases-root .phases-info-kicker,#phases-root .phases-stage-tag{font-size:10px;font-weight:700;letter-spacing:.15em}
+#phases-root .phases-eyebrow{display:flex;align-items:center;gap:12px;color:var(--phase-muted);margin:0 0 24px}
+#phases-root .phases-eyebrow span,#phases-root .phases-caption i{display:inline-block;width:7px;height:7px;background:var(--phase-accent);border-radius:50%}
+#phases-root h2{font-family:Manrope,sans-serif;font-size:clamp(48px,6vw,88px);font-weight:600;letter-spacing:-.065em;line-height:.98;margin:0}
+#phases-root h2 em{font-style:normal;color:#839887}
+#phases-root .phases-intro{max-width:300px;color:var(--phase-muted);font-size:15px;line-height:1.7;margin:0 0 5px}
+#phases-root .phases-main{display:grid;grid-template-columns:minmax(0,1.45fr) minmax(300px,.8fr);border:1px solid #c8d3c8;background:#fafaf5}
+#phases-root .phases-visual{min-width:0;background:#e7eee6;display:flex;flex-direction:column;padding:24px 28px 20px}
+#phases-root .phases-visual-top,#phases-root .phases-caption{display:flex;justify-content:space-between;gap:16px;color:#536e5d}
+#phases-root .phases-drawing{width:100%;height:auto;display:block;margin:auto 0}
+#phases-root .phases-caption{border-top:1px solid #c0d0c2;padding-top:17px;font-size:9px}
+#phases-root .phases-caption i{width:6px;height:6px;margin-right:7px}
+#phases-root .phases-info{display:flex;flex-direction:column;padding:28px clamp(25px,3vw,48px) 30px}
+#phases-root .phases-info-kicker{display:flex;justify-content:space-between;gap:15px;color:var(--phase-muted);padding-bottom:22px;margin:0;border-bottom:1px solid #d8dfd6}
+#phases-root .phases-info-kicker span{font-size:16px;color:var(--phase-accent)}
+#phases-root .phases-content{padding:38px 0 30px;min-height:242px}
+#phases-root .phases-stage-tag{color:#aa693c;text-transform:uppercase;margin:0 0 17px}
+#phases-root h3{font:600 clamp(29px,2.5vw,40px)/1.12 Manrope,sans-serif;letter-spacing:-.055em;margin:0 0 16px}
+#phases-root .phases-description{font-size:14px;line-height:1.7;color:#586e60;margin:0;max-width:360px}
+#phases-root .phases-detail{font-size:11px;font-weight:700;line-height:1.6;color:#587361;margin:20px 0 0}
+#phases-root .phases-controls{margin-top:auto;border-top:1px solid #d8dfd6}
+#phases-root .phases-controls button{appearance:none;width:100%;display:grid;grid-template-columns:34px 1fr auto;align-items:center;text-align:left;gap:10px;border:0;border-bottom:1px solid #d8dfd6;background:transparent;color:#526b5a;padding:14px 4px;font:600 14px 'DM Sans',sans-serif;cursor:pointer;transition:color .2s,background .2s}
+#phases-root .phases-controls button:hover{background:#edf2e9;color:#243d30}
+#phases-root .phases-controls button[aria-pressed=true]{color:#a96334}
+#phases-root .phases-controls button:focus-visible{outline:3px solid #a85c2b;outline-offset:2px;position:relative;z-index:1}
+#phases-root .phases-button-number{font-size:10px;letter-spacing:.08em;color:#738a79}
+#phases-root .phases-button-arrow{font-size:17px;opacity:.4}
+#phases-root [aria-pressed=true] .phases-button-arrow{opacity:1}
+#phases-root .phases-note{font-size:11px;line-height:1.5;color:#667b6c;margin:22px 0 0}
+@media(max-width:800px){#phases-root .phases-heading{align-items:start;flex-direction:column;gap:22px}#phases-root .phases-intro{max-width:480px}#phases-root .phases-main{grid-template-columns:1fr}#phases-root .phases-content{min-height:0}#phases-root .phases-info{padding:26px}}
+@media(max-width:480px){#phases-root{padding-left:20px;padding-right:20px}#phases-root .phases-visual{padding:18px 15px}#phases-root .phases-visual-top,#phases-root .phases-caption{font-size:8px;letter-spacing:.08em}#phases-root .phases-heading{margin-bottom:30px}}
+@media(prefers-reduced-motion:reduce){#phases-root .phases-controls button{transition:none}}
